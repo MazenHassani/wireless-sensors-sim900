@@ -1,0 +1,13 @@
+# Uncomment the line below to keep your phone number private
+# (config.h contains TARGET_PHONE — don't commit it to a public repo)
+# sim900amini/config.h
+
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.map
+
+# OS noise
+.DS_Store
+Thumbs.db
